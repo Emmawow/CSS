@@ -1,0 +1,51 @@
+body {
+  background-color: #272744;
+  color: #fbf5ef;
+}
+/*Header*/
+.page-header {
+  color: #c69fa5;
+}
+.main-nav {
+}
+.main-nav__list {
+  background-image: url("../images/hus.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  height: 200px;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  align-items: center;
+  list-style: none;
+}
+.main-nav__item {
+  background-color: white;
+  opacity: 0.7;
+  padding: 20px;
+  border-radius: 999px;
+  border: 1px lightblue;
+}
+.main-nav__link {
+  text-decoration: none;
+}
+
+/*Index*/
+.page-title {
+  color: #c69fa5;
+}
+.group-card__subtitle {
+  color: #c69fa5;
+}
+.group-card__text {
+}
+.assignment-card__subtitle {
+  color: #c69fa5;
+}
+.assignment-card__text {
+}
+.site-footer__text {
+  color: #f2d3ab;
+}
