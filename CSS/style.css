@@ -9,7 +9,7 @@ body {
 .main-nav {
 }
 .main-nav__list {
-  background-image: url("../images/hus.png");
+  background-image: url("../images/hus.png"); /*Bild gjord av Prism Emerald, publserad på LOSPEC.com*/
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -44,17 +44,27 @@ body {
 /*Index*/
 .page-title {
   color: #c69fa5;
+  text-align: center;
 }
 .group-card__subtitle {
   color: #c69fa5;
+  text-align: center;
 }
 .group-card__text {
+  text-align: center;
 }
 .assignment-card__subtitle {
   color: #c69fa5;
+  text-align: center;
 }
 .assignment-card__text {
+  text-align: center;
 }
 .site-footer__text {
   color: #f2d3ab;
+  text-align: center;
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100%;
 }
