@@ -1,5 +1,5 @@
 body {
-  background-color: #272744;
+  background-color: #202136;
   color: #fbf5ef;
 }
 /*Header*/
@@ -44,17 +44,43 @@ body {
 /*Index*/
 .page-title {
   color: #c69fa5;
+  text-align: center;
+}
+.group-card{
+  background-color: #2d3052;
+  padding: 1rem;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  border: 2px solid #4c537d;
 }
 .group-card__subtitle {
   color: #c69fa5;
+  text-align: center;
 }
 .group-card__text {
+  text-align: center;
+}
+.assignment-card{
+  background-color: #2d3052;
+  padding: 1rem;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  border: 2px solid #4c537d;
 }
 .assignment-card__subtitle {
   color: #c69fa5;
+  text-align: center;
 }
 .assignment-card__text {
+  text-align: center;
+}
+.site-footer{
+  background-color: #272744;
+  padding: 1rem;
+  border-radius: 5px;
+  margin-bottom: 1rem;
 }
 .site-footer__text {
   color: #f2d3ab;
+  text-align: center;
 }
