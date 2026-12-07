@@ -22,17 +22,23 @@ body {
   list-style: none;
 }
 .main-nav__item {
-  background-color: #272744;
-  opacity: 0.7;
-  padding: 20px;
-  border-radius: 999px;
-  border-style: solid;
-  border-width: 5px;
-  border-color: #272744;
 }
 .main-nav__link {
+  display: inline-block;
+  color: #fbf5ef;
+  background-color: #272744;
   text-decoration: none;
-  color: white;
+  padding: 20px;
+  border-radius: 999px;
+  border: 1px solid lightblue;
+  text-decoration: none;
+}
+.main-nav__link:hover,
+.main-nav__link:focus-visible {
+  background-color: #c69fa5;
+  color: #272744;
+  border: 1px solid #f2d3ab;
+  transform: translateY(-3px); /*gör så att länken flyttas upp lite när man håller musen över den*/
 }
 
 /*Index*/
