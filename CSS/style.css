@@ -1,7 +1,9 @@
 body {
   background-color: #272744;
   color: #fbf5ef;
+  font-family: sans-serif; /*Stylade fonts med fallbacks kan göras sen*/
 }
+
 /*Header*/
 .page-header {
   color: #c69fa5;
@@ -9,7 +11,7 @@ body {
 .main-nav {
 }
 .main-nav__list {
-  background-image: url("../images/hus.png"); /*Bild gjord av Prism Emerald, publserad på LOSPEC.com*/
+  background-image: url("../images/hus.png"); /*Bild gjord av Prism Emerald, publicerad på LOSPEC.com*/
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -38,7 +40,9 @@ body {
   background-color: #c69fa5;
   color: #272744;
   border: 1px solid #f2d3ab;
-  transform: translateY(-3px); /*gör så att länken flyttas upp lite när man håller musen över den*/
+  transform: translateY(
+    -3px
+  ); /*gör så att länken flyttas upp lite när man håller musen över den*/
 }
 
 /*Index*/
