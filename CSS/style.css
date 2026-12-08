@@ -32,6 +32,8 @@ h2 {
   min-height: 200px;
   display: flex; /*flexbox*/
   align-items: center;
+  border-radius: 5px;
+  box-shadow: 3px 3px #272744; /* Liten skugga för att avskilja nav från resterande */
 }
 .main-nav__list {
   display: flex;
@@ -78,8 +80,8 @@ h2 {
 }
 .intro-cards {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 24px;
+  grid-template-columns: 1fr;
+  gap: 1rem;
 }
 .group-card {
   background-color: #2d3052;
@@ -119,16 +121,43 @@ h2 {
   background-color: #272744;
   padding: 1rem;
   border-radius: 5px;
+  margin-top: 2rem;
   margin-bottom: 1rem;
-  position: fixed;
-  left: 0;
-  bottom: 0;
   width: 100%;
+  box-sizing: border-box;
 }
 .site-footer__text {
   font-size: 1rem;
   line-height: 1.6;
   color: #f2d3ab;
+  text-align: center;
+}
+.skins-card {
+  background-color: #2d3052;
+  padding: 1rem;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  border: 2px solid #4c537d;
+}
+.skins-card__subtitle {
+  color: #c69fa5;
+  text-align: center;
+}
+.skins-card__text {
+  text-align: center;
+}
+.server-card {
+  background-color: #2d3052;
+  padding: 1rem;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  border: 2px solid #4c537d;
+}
+.server-card__subtitle {
+  color: #c69fa5;
+  text-align: center;
+}
+.server-card__text {
   text-align: center;
 }
 /*subpages*/
@@ -197,9 +226,30 @@ h2 {
   line-height: 1.6;
   text-align: center;
 }
-/*media query*/
-@media (max-width: 768px) {
+.skins-card__image {
+  width: 150px;
+}
+.skins-card__item {
+  border: solid #8b6d9c 2px;
+  border-radius: 5px;
+  padding: 2%;
+  background-color: #494d7e;
+}
+.skins-card__list {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  gap: 10px;
+}
+.skins-card__username {
+  text-align: center;
+}
+
+/*media query för att få intro korten att anpassa efter större skärmar.*/
+@media (min-width: 768px) {
   .intro-cards {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
   }
 }
