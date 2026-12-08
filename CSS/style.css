@@ -1,7 +1,23 @@
 body {
   background-color: #272744;
   color: #fbf5ef;
-  font-family: sans-serif; /*Stylade fonts med fallbacks kan göras sen*/
+  font-family:
+    uacari-regular, sans-serif; /*Stylade fonts med fallbacks kan göras sen*/
+}
+
+@font-face {
+  font-family: minecraft-seven; /*Font gjord av Patrick Griffin*/
+  src: url(MinecraftSeven.ttf);
+}
+
+@font-face {
+  font-family: uacari-regular;
+  src: url(UacariLegacy-Bold.ttf);
+}
+
+h1,
+h2 {
+  font-family: minecraft-seven, sans-serif;
 }
 
 /*Header*/
