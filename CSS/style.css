@@ -74,6 +74,7 @@ h2 {
 
 /*Index*/
 .page-title {
+  font-size: 2.5rem;
   color: #c69fa5;
   text-align: center;
 }
@@ -90,10 +91,13 @@ h2 {
   border: 2px solid #4c537d;
 }
 .group-card__subtitle {
+  font-size: 1.75rem;
   color: #c69fa5;
   text-align: center;
 }
 .group-card__text {
+  font-size: 1rem;
+  line-height: 1.6;
   text-align: center;
 }
 .assignment-card {
@@ -104,10 +108,13 @@ h2 {
   border: 2px solid #4c537d;
 }
 .assignment-card__subtitle {
+  font-size: 1.75rem;
   color: #c69fa5;
   text-align: center;
 }
 .assignment-card__text {
+  font-size: 1rem;
+  line-height: 1.6;
   text-align: center;
 }
 .site-footer {
@@ -120,6 +127,8 @@ h2 {
   box-sizing: border-box;
 }
 .site-footer__text {
+  font-size: 1rem;
+  line-height: 1.6;
   color: #f2d3ab;
   text-align: center;
 }
@@ -163,10 +172,13 @@ h2 {
   border: 2px solid #4c537d;
 }
 .member-card__subtitle {
+  font-size: 1.75rem;
   color: #c69fa5;
   text-align: center;
 }
 .member-card__text {
+  font-size: 1rem;
+  line-height: 1.6;
   text-align: center;
 }
 /*contact*/
@@ -180,10 +192,13 @@ h2 {
   border: 2px solid #4c537d;
 }
 .contact-card__subtitle {
+  font-size: 1.75rem;
   color: #c69fa5;
   text-align: center;
 }
 .contact-card__text {
+  font-size: 1rem;
+  line-height: 1.6;
   text-align: center;
 }
 .contact-card__link {
@@ -202,10 +217,13 @@ h2 {
   border: 2px solid #4c537d;
 }
 .projects-card__subtitle {
+  font-size: 1.75rem;
   color: #c69fa5;
   text-align: center;
 }
 .projects-card__text {
+  font-size: 1rem;
+  line-height: 1.6;
   text-align: center;
 }
 .skins-card__image {
