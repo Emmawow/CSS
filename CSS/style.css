@@ -49,7 +49,8 @@ h2 {
   background-color: #272744;
   text-decoration: none;
   padding: 20px;
-  border-radius: 999px;
+  border-radius: 5px;
+  box-shadow: 3px 3px #292929; /* Liten skugga för att avskilja nav från resterande */
   border: 1px solid lightblue;
   text-decoration: none;
 }
@@ -67,6 +68,12 @@ h2 {
 .page-title {
   color: #c69fa5;
   text-align: center;
+}
+.intro-cards {
+  display: grid;
+  grid-template-columns: auto auto;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
 }
 .group-card {
   background-color: #2d3052;
@@ -101,8 +108,22 @@ h2 {
   padding: 1rem;
   border-radius: 5px;
   margin-bottom: 1rem;
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100%;
 }
 .site-footer__text {
   color: #f2d3ab;
   text-align: center;
+}
+@media only screen and (min-width: 300px) {
+  .intro-cards {
+    grid-template-columns: 1fr;
+  }
+}
+@media only screen and (min-width: 1200px) {
+  .intro-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
