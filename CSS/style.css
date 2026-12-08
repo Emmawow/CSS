@@ -15,7 +15,7 @@ body {
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  display: flex;
+  display: flex; /*flexbox*/
   height: 200px;
   flex-direction: row;
   flex-wrap: wrap;
@@ -34,6 +34,9 @@ body {
   border-radius: 999px;
   border: 1px solid lightblue;
   text-decoration: none;
+}
+.main-nav__link--active{
+  border: 5px solid lightblue;
 }
 .main-nav__link:hover,
 .main-nav__link:focus-visible {
