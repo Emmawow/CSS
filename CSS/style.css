@@ -1,7 +1,23 @@
 body {
   background-color: #202136;
   color: #fbf5ef;
-  font-family: sans-serif; /*Stylade fonts med fallbacks kan göras sen*/
+  font-family:
+    uacari-regular, sans-serif; /*Stylade fonts med fallbacks kan göras sen*/
+}
+
+@font-face {
+  font-family: minecraft-seven; /*Font gjord av Patrick Griffin*/
+  src: url(MinecraftSeven.ttf);
+}
+
+@font-face {
+  font-family: uacari-regular;
+  src: url(UacariLegacy-Bold.ttf);
+}
+
+h1,
+h2 {
+  font-family: minecraft-seven, sans-serif;
 }
 
 /*Header*/
@@ -9,9 +25,7 @@ body {
   color: #c69fa5;
 }
 .main-nav {
-}
-.main-nav__list {
-  background-image: url("../images/hus.png"); /*Bild gjord av Prism Emerald, publicerad på LOSPEC.com*/
+  background-image: url("../images/the-end-banner.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -31,7 +45,8 @@ body {
   background-color: #272744;
   text-decoration: none;
   padding: 20px;
-  border-radius: 999px;
+  border-radius: 5px;
+  box-shadow: 3px 3px #292929; /* Liten skugga för att avskilja nav från resterande */
   border: 1px solid lightblue;
   text-decoration: none;
 }
@@ -53,7 +68,13 @@ body {
   color: #c69fa5;
   text-align: center;
 }
-.group-card{
+.intro-cards {
+  display: grid;
+  grid-template-columns: auto auto;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+.group-card {
   background-color: #2d3052;
   padding: 1rem;
   border-radius: 10px;
@@ -67,7 +88,7 @@ body {
 .group-card__text {
   text-align: center;
 }
-.assignment-card{
+.assignment-card {
   background-color: #2d3052;
   padding: 1rem;
   border-radius: 10px;
@@ -81,13 +102,27 @@ body {
 .assignment-card__text {
   text-align: center;
 }
-.site-footer{
+.site-footer {
   background-color: #272744;
   padding: 1rem;
   border-radius: 5px;
   margin-bottom: 1rem;
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100%;
 }
 .site-footer__text {
   color: #f2d3ab;
   text-align: center;
+}
+@media only screen and (min-width: 300px) {
+  .intro-cards {
+    grid-template-columns: 1fr;
+  }
+}
+@media only screen and (min-width: 1200px) {
+  .intro-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
