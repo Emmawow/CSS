@@ -29,13 +29,12 @@ body {
   display: inline-block;
   color: #fbf5ef;
   background-color: #272744;
-  text-decoration: none;
   padding: 20px;
   border-radius: 999px;
   border: 1px solid lightblue;
   text-decoration: none;
 }
-.main-nav__link--active{
+.main-nav__link--active{ /*Modifier som visar vilken aktiv sida man är på*/
   border: 5px solid lightblue;
 }
 .main-nav__link:hover,
@@ -89,5 +88,62 @@ body {
 }
 .site-footer__text {
   color: #f2d3ab;
+  text-align: center;
+}
+/*subpages*/
+/*about sidorna*/
+.member {
+}
+.member-card{
+  background-color: #2d3052;
+  padding: 1rem;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  border: 2px solid #4c537d;
+}
+.member-card__subtitle{
+  color: #c69fa5;
+  text-align: center;
+}
+.member-card__text{
+  text-align: center;
+}
+/*contact*/
+.contact{
+}
+.contact-card{
+  background-color: #2d3052;
+  padding: 1rem;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  border: 2px solid #4c537d;
+}
+.contact-card__subtitle{
+  color: #c69fa5;
+  text-align: center;
+}
+.contact-card__text{
+  text-align: center;
+}
+.contact-card__link{
+  color: #f2d3ab;
+}
+.contact-card--email{
+}
+/*projects*/
+.projects{
+}
+.projects-card{
+  background-color: #2d3052;
+  padding: 1rem;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  border: 2px solid #4c537d;
+}
+.projects-card__subtitle{
+  color: #c69fa5;
+  text-align: center;
+}
+.projects-card__text{
   text-align: center;
 }
