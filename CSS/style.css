@@ -29,15 +29,21 @@ h2 {
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
+  min-height: 200px;
   display: flex; /*flexbox*/
-  height: 200px;
+  align-items: center;
+}
+.main-nav__list {
+  display: flex;
   flex-direction: row;
   flex-wrap: wrap;
   justify-content: space-evenly;
   align-items: center;
   list-style: none;
+  width: 100%;
 }
 .main-nav__item {
+  list-style: none;
 }
 .main-nav__link {
   display: inline-block;
@@ -48,6 +54,7 @@ h2 {
   box-shadow: 3px 3px #292929; /* Liten skugga för att avskilja nav från resterande */
   border: 1px solid lightblue;
   text-decoration: none;
+  white-space: nowrap;
 }
 .main-nav__link--active{ /*Modifier som visar vilken aktiv sida man är på*/
   border: 5px solid lightblue;
@@ -69,7 +76,6 @@ h2 {
 }
 .intro-cards {
   display: grid;
-  grid-template-columns: auto auto;
   grid-template-columns: repeat(2, 1fr);
   gap: 24px;
 }
@@ -176,10 +182,5 @@ h2 {
 @media only screen and (min-width: 300px) {
   .intro-cards {
     grid-template-columns: 1fr;
-  }
-}
-@media only screen and (min-width: 1200px) {
-  .intro-cards {
-    grid-template-columns: repeat(2, 1fr);
   }
 }
