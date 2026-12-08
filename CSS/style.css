@@ -203,6 +203,7 @@ h2 {
 }
 .contact-card__link {
   color: #f2d3ab;
+  text-align: center;
 }
 .contact-card--email {
 }
