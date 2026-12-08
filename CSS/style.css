@@ -25,12 +25,14 @@ h2 {
   color: #c69fa5;
 }
 .main-nav {
-}
-.main-nav__list {
-  background-image: url("../images/hus.png"); /*Bild gjord av Prism Emerald, publicerad på LOSPEC.com*/
+  background-image: url("../images/the-end-banner.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
+  border-radius: 5px;
+  box-shadow: 3px 3px #292929; /* Liten skugga för att avskilja nav från resterande */
+}
+.main-nav__list {
   display: flex;
   height: 200px;
   flex-direction: row;
