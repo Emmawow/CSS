@@ -1,9 +1,3 @@
-body {
-  background-color: #202136;
-  color: #fbf5ef;
-  font-family: uacari-regular, sans-serif; /*Stylade fonts med fallbacks*/
-}
-
 @font-face {
   font-family: minecraft-seven; /*Font gjord av Patrick Griffin*/
   src: url(MinecraftSeven.ttf);
@@ -12,6 +6,12 @@ body {
 @font-face {
   font-family: uacari-regular;
   src: url(UacariLegacy-Bold.ttf);
+}
+
+body {
+  background-color: #202136;
+  color: #fbf5ef;
+  font-family: uacari-regular, sans-serif; /*Stylade fonts med fallbacks*/
 }
 
 h1,
@@ -204,7 +204,7 @@ h2 {
   color: #f2d3ab;
   text-align: center;
 }
-.contact-card--email {
+.contact-card__email {
 }
 /*projects*/
 .projects {
