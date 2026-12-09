@@ -1,8 +1,7 @@
 body {
   background-color: #202136;
   color: #fbf5ef;
-  font-family:
-    uacari-regular, sans-serif; /*Stylade fonts med fallbacks kan göras sen*/
+  font-family: uacari-regular, sans-serif; /*Stylade fonts med fallbacks*/
 }
 
 @font-face {
